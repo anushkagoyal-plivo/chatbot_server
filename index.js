@@ -96,3 +96,22 @@ app.post("/api/reset", (req, res) => {
 app.listen(PORT, () => {
   console.log(`Chatbot server listening on http://localhost:${PORT} (model: ${MODEL})`);
 });
+<script>
+  (function(d, s, o, f, js, fjs) {
+    const origin = 'https://agent-chat.plivo.com'
+    js = d.createElement(s), fjs = d.getElementsByTagName(s)[0]
+    js.id = o
+    js.src = origin + f
+    js.async = 1
+    fjs.parentNode.insertBefore(js, fjs)
+    js.onload = (e) => (_moduleAC.init(origin))
+  }(document, 'script', '_ac', '/assets/js/widget.js'))
+  window.__C_CHAT_CONFIG = {
+    appInfo: {
+      appId: 'ec44eb38-ff3b-4469-8125-82b9e8c8b93b',
+      appKey: '7ae9932e7d2fda8a812509c6be3b38f67d98ded0497571c502fe4c69f970d784',
+      region: 'ap-south-1',
+      device: 'web'
+    },
+  }
+</script>
